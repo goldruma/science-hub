@@ -1,15 +1,18 @@
 {
-  "generated_at": "2026-12-21T13:41:57+00:00",
+  "generated_at": "2026-12-21T22:19:15+00:00",
   "source_count": 29,
-  "ok_count": 21,
+  "ok_count": 18,
   "failed_sources": [
+    "kaist_ug",
+    "kaist_grad",
     "dgist_adm",
     "yonsei_adm",
     "gbs",
     "djshs",
     "kofac",
     "nrf",
-    "kmo",
+    "moe",
+    "msit",
     "kjmo"
   ],
   "item_count": 400,
@@ -33,6 +36,47 @@
         "입학/입시"
       ],
       "collected_at": "2026-12-18T02:56:11+00:00"
+    },
+    {
+      "uid": "d0aec370cccd4174",
+      "source_id": "kmo",
+      "org": "한국수학올림피아드(KMO)·대한수학회",
+      "org_type": "olympiad",
+      "title": "웅진재단 제19기 수학영재 장학생 선발 관련 안내",
+      "link": "https://www.kmo.or.kr/board/list.html?code=kmo_notice01&num=26377",
+      "date": "2026-12-21",
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "수학"
+      ],
+      "category": [
+        "영재교육",
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-21T22:19:05+00:00"
+    },
+    {
+      "uid": "b21282dbf4ac32df",
+      "source_id": "kmo",
+      "org": "한국수학올림피아드(KMO)·대한수학회",
+      "org_type": "olympiad",
+      "title": "제40회 한국수학올림피아드(KMO) 2차시험 결과 발표",
+      "link": "https://www.kmo.or.kr/board/list.html?code=kmo_notice01&num=26376",
+      "date": "2026-12-21",
+      "grade": [
+        "고등",
+        "중등"
+      ],
+      "field": [
+        "수학"
+      ],
+      "category": [
+        "올림피아드/대회"
+      ],
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "abd2b39c48fa5684",
@@ -71,7 +115,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "164c4bb1dacd9a92",
@@ -91,7 +135,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "bc28ec5267bf82d2",
@@ -110,7 +154,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "97b661dc5ad0b9bb",
@@ -130,7 +174,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "16c146bb9eb88e51",
@@ -246,7 +290,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:51+00:00"
+      "collected_at": "2026-12-21T22:19:09+00:00"
     },
     {
       "uid": "56a1812ee02582d1",
@@ -386,7 +430,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:56+00:00"
+      "collected_at": "2026-12-21T22:19:14+00:00"
     },
     {
       "uid": "dea58ea4f49dcae1",
@@ -889,7 +933,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "160129e84ec8312c",
@@ -947,7 +991,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "18782f797ef98f2d",
@@ -1043,7 +1087,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "8127f912ec114975",
@@ -1179,7 +1223,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "b32b61d964c2d14d",
@@ -1257,7 +1301,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:56+00:00"
+      "collected_at": "2026-12-21T22:19:14+00:00"
     },
     {
       "uid": "8670632c219e2522",
@@ -1393,7 +1437,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "b5cb9267c0cabb3e",
@@ -1413,7 +1457,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "194011e9420f62da",
@@ -1805,7 +1849,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "cad7b081ec29bfa8",
@@ -2140,7 +2184,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "547049e49329301b",
@@ -2161,7 +2205,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "7cff932973fe3a4b",
@@ -2182,7 +2226,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "ef72bf66b22becf8",
@@ -2202,7 +2246,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "1e836b508ed12bfe",
@@ -2322,7 +2366,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "eefaca10f6d44762",
@@ -2343,7 +2387,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "87fd5ec1fc3e6af3",
@@ -2403,7 +2447,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "cd752a64595c7b3b",
@@ -2499,7 +2543,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "b981c58af56dda4d",
@@ -2735,7 +2779,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "60fb081afcdac2b2",
@@ -2870,7 +2914,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "ea319239cc96d0b1",
@@ -3042,7 +3086,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:56+00:00"
+      "collected_at": "2026-12-21T22:19:14+00:00"
     },
     {
       "uid": "85ccc3dd4feac726",
@@ -3199,7 +3243,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "31d5fa6611d11daf",
@@ -3279,7 +3323,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "5f5765b39e1990fe",
@@ -3417,7 +3461,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "d7bb689c236a7126",
@@ -3619,7 +3663,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:56+00:00"
+      "collected_at": "2026-12-21T22:19:14+00:00"
     },
     {
       "uid": "b6ee21e7ec0b0c74",
@@ -3638,7 +3682,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:56+00:00"
+      "collected_at": "2026-12-21T22:19:14+00:00"
     },
     {
       "uid": "1b8247e39ba014aa",
@@ -4315,7 +4359,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "a9ff9df9922e2d57",
@@ -4822,7 +4866,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "4069d8801f144e5d",
@@ -5422,7 +5466,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "a1aec4015497a204",
@@ -5543,7 +5587,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "f57f1c084a4a4a7f",
@@ -5563,7 +5607,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "c68f6b0f8e07f409",
@@ -5583,7 +5627,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "724c70844e9ed064",
@@ -5837,7 +5881,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "2e68d5d2ce4a3663",
@@ -5875,7 +5919,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "11adc9b846e3629b",
@@ -5895,7 +5939,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "1416c471beea3f2c",
@@ -5956,7 +6000,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:53+00:00"
+      "collected_at": "2026-12-21T22:19:10+00:00"
     },
     {
       "uid": "038e6a6d0324e7af",
@@ -6149,7 +6193,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:39+00:00"
+      "collected_at": "2026-12-21T22:17:44+00:00"
     },
     {
       "uid": "45d4076d80ce5e7d",
@@ -6206,7 +6250,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "46a557de8d8f05fd",
@@ -6225,7 +6269,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "83113cc5c2607ba5",
@@ -6246,7 +6290,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "fad358ccc1742ade",
@@ -6305,7 +6349,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "debb70146f518f88",
@@ -6364,7 +6408,7 @@
         "입학/입시",
         "정책/보도"
       ],
-      "collected_at": "2026-12-21T13:40:43+00:00"
+      "collected_at": "2026-12-21T22:17:49+00:00"
     },
     {
       "uid": "8bf08c0435f52bf3",
@@ -6384,7 +6428,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "e505fcf4b77a9f01",
@@ -6423,7 +6467,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "bde7cf7810861481",
@@ -6444,7 +6488,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "85d4f23cd969b334",
@@ -6464,7 +6508,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:41+00:00"
+      "collected_at": "2026-12-21T22:17:47+00:00"
     },
     {
       "uid": "1f36bc96e4db5a49",
@@ -6524,7 +6568,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:53+00:00"
+      "collected_at": "2026-12-21T22:19:10+00:00"
     },
     {
       "uid": "faa74afad5cbe7ee",
@@ -6544,7 +6588,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:53+00:00"
+      "collected_at": "2026-12-21T22:19:10+00:00"
     },
     {
       "uid": "a19a266948460ee4",
@@ -6564,7 +6608,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "f6389c36fb6a0bf6",
@@ -6584,7 +6628,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "e548de0126fc2a79",
@@ -6623,7 +6667,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T00:00:52+00:00"
+      "collected_at": "2026-12-21T22:19:05+00:00"
     },
     {
       "uid": "6b1b76d522fe6752",
@@ -6643,597 +6687,7 @@
       "category": [
         "올림피아드/대회"
       ],
-      "collected_at": "2026-12-21T13:41:53+00:00"
-    },
-    {
-      "uid": "8f812a3f691a8b0f",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "예비KAISTian",
-      "link": "https://admission.kaist.ac.kr/undergraduate/kpf",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타",
-        "정보/컴퓨터"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "3b2b1a1095571690",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "창의도전전형",
-      "link": "https://admission.kaist.ac.kr/undergraduate/guide/sub02/ccs",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "ee019f7c04e98b43",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "수능우수자전형",
-      "link": "https://admission.kaist.ac.kr/undergraduate/guide/LateAdmission/sub03",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "a0cd0ded5cabb6a8",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "전형별 경쟁률",
-      "link": "https://admission.kaist.ac.kr/undergraduate/admission/rsub",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "849480a0afb9ffbe",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "2027학년도",
-      "link": "https://admission.kaist.ac.kr/undergraduate/admission/rsub/2027",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "6426f6b3c460ec8a",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "창의적글로벌리더",
-      "link": "https://admission.kaist.ac.kr/undergraduate/kpf/sub04",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "a77286ebb9ed54c8",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "면접기출문제",
-      "link": "https://admission.kaist.ac.kr/undergraduate/admission/sub02",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "d06e0c44e0ba2f07",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "입학관련서식",
-      "link": "https://admission.kaist.ac.kr/undergraduate/admission/sub03",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "56c3d2f3fcdb7518",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "2026학년도",
-      "link": "https://admission.kaist.ac.kr/undergraduate/admission/rsub/2026",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "d942188bfd9cc1d7",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "2025학년도",
-      "link": "https://admission.kaist.ac.kr/undergraduate/admission/rsub/2025",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "974060ed98a8b09d",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "2024학년도",
-      "link": "https://admission.kaist.ac.kr/undergraduate/admission/rsub/2024",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "1cf64673e7aa638a",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "2023학년도",
-      "link": "https://admission.kaist.ac.kr/undergraduate/admission/rsub/2023",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "1a79d14b51f4bb30",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "2022학년도",
-      "link": "https://admission.kaist.ac.kr/undergraduate/admission/rsub/2022",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "6714f945a68047d9",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "Twitter",
-      "link": "https://twitter.com/kaistpr",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "306c5f3e1139fd2d",
-      "source_id": "kaist_ug",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "Instagram",
-      "link": "https://www.instagram.com/official_kaist/",
-      "date": null,
-      "grade": [
-        "고등"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:33+00:00"
-    },
-    {
-      "uid": "33590467b84259a5",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "신입생 및 군학프로그램",
-      "link": "https://admission.kaist.ac.kr/graduate/spring/rsub",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "68b0eff76dac8be9",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "(KAIST석사재학생)석·박통합",
-      "link": "https://admission.kaist.ac.kr/graduate/spring/student",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타",
-        "정보/컴퓨터"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "2a8e6504b1feedc8",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "(KAIST학사재학생)학·석박연계",
-      "link": "https://admission.kaist.ac.kr/graduate/spring/tube",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타",
-        "정보/컴퓨터"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "36c7421f130b2e08",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "신입생 및 군학프로그램",
-      "link": "https://admission.kaist.ac.kr/graduate/fall/freshman",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "5d156379fee38da1",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "(KAIST석사재학생)석·박통합",
-      "link": "https://admission.kaist.ac.kr/graduate/fall/student",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타",
-        "정보/컴퓨터"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "69e9f0f001a6664f",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "(KAIST학사재학생)학·석박연계",
-      "link": "https://admission.kaist.ac.kr/graduate/fall/tube",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타",
-        "정보/컴퓨터"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "9ff490b118b91fc5",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "주요행정부서",
-      "link": "https://admission.kaist.ac.kr/graduate/about/sub03",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "360318d2c83c7dd7",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "찾아오시는 길",
-      "link": "https://admission.kaist.ac.kr/graduate/about/sub04",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "af9d5ea4db9e8096",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "연구분야찾기",
-      "link": "https://admission.kaist.ac.kr/graduate/about/sub05",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "a22406886a5f6371",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "대학·학과소개",
-      "link": "https://admission.kaist.ac.kr/graduate/notice/sub04",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "830a4c3e47d46581",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "YouTube",
-      "link": "https://admission.kaist.ac.kr/graduate/notice/sub03",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "d539b2f459e8721d",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "Notice",
-      "link": "https://admission.kaist.ac.kr/graduate/notice",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "72f42026d82f40c9",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "Twitter",
-      "link": "https://twitter.com/kaistpr",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "87d5030aabd93b26",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "Instagram",
-      "link": "https://www.instagram.com/official_kaist/",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
-    },
-    {
-      "uid": "81555bc923f2d628",
-      "source_id": "kaist_grad",
-      "org": "KAIST",
-      "org_type": "univ",
-      "title": "Facebook",
-      "link": "https://www.facebook.com/KAIST.official",
-      "date": null,
-      "grade": [
-        "전체"
-      ],
-      "field": [
-        "융합/기타"
-      ],
-      "category": [
-        "연구/R&E",
-        "입학/입시"
-      ],
-      "collected_at": "2026-12-21T13:40:35+00:00"
+      "collected_at": "2026-12-21T22:19:10+00:00"
     },
     {
       "uid": "69be0dffeb4766ef",
@@ -7253,7 +6707,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "106326acc3823b00",
@@ -7273,7 +6727,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "3b399d6493f972cb",
@@ -7293,7 +6747,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "4d658d986094b420",
@@ -7313,7 +6767,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "f3fcc63933ddf325",
@@ -7333,7 +6787,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "3501c9d27fa5f99e",
@@ -7353,7 +6807,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "0172d857cfec2994",
@@ -7373,7 +6827,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "4c476ecea2a38c7d",
@@ -7393,7 +6847,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "d8d0b2713b19195c",
@@ -7413,7 +6867,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "b8de9f051c2374eb",
@@ -7433,7 +6887,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:45+00:00"
+      "collected_at": "2026-12-21T22:17:51+00:00"
     },
     {
       "uid": "d2ca050c36d1edf7",
@@ -7452,7 +6906,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "3d2d379a689b3e6c",
@@ -7471,7 +6925,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "e79670e5eed37a75",
@@ -7490,7 +6944,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "a4212b00adfbcc53",
@@ -7509,7 +6963,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "d23060187bcdb064",
@@ -7528,7 +6982,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "3ec128a375edb735",
@@ -7547,7 +7001,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "e443a6a121a2900f",
@@ -7567,7 +7021,7 @@
         "영재교육",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "eaf84256cc8e7b07",
@@ -7586,7 +7040,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "fff001a2343b443d",
@@ -7606,7 +7060,7 @@
         "영재교육",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "de19fbb35790fdac",
@@ -7626,7 +7080,7 @@
         "입학/입시",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "9f4d87f2146b7b0b",
@@ -7646,7 +7100,7 @@
         "입학/입시",
         "행사/설명회"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "0e7c2ae91996ba90",
@@ -7665,7 +7119,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "b79831de11631242",
@@ -7684,7 +7138,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "b55cdf08af44fcd0",
@@ -7703,7 +7157,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "bbf562ea8b0e827e",
@@ -7722,7 +7176,7 @@
       "category": [
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:48+00:00"
+      "collected_at": "2026-12-21T22:17:52+00:00"
     },
     {
       "uid": "c8e21e554c630530",
@@ -7742,7 +7196,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
     },
     {
       "uid": "92737eba839702cd",
@@ -7762,7 +7216,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
     },
     {
       "uid": "8301d119621c76a9",
@@ -7782,7 +7236,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
     },
     {
       "uid": "e45fd5556848b585",
@@ -7802,7 +7256,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
     },
     {
       "uid": "810c7a781d48df96",
@@ -7822,7 +7276,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
     },
     {
       "uid": "06548f8eb8c9ff87",
@@ -7842,7 +7296,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
     },
     {
       "uid": "63d2824009909f8c",
@@ -7862,7 +7316,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
     },
     {
       "uid": "7a4ee85aae0a59cc",
@@ -7882,7 +7336,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
     },
     {
       "uid": "1ea5731fe8f340c3",
@@ -7902,7 +7356,7 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
     },
     {
       "uid": "60a37e8572412c3c",
@@ -7922,7 +7376,568 @@
         "연구/R&E",
         "입학/입시"
       ],
-      "collected_at": "2026-12-21T13:40:53+00:00"
+      "collected_at": "2026-12-21T22:17:55+00:00"
+    },
+    {
+      "uid": "6c26d503e9afd78d",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "온/오프라인 입학설명회",
+      "link": "https://adm-g.unist.ac.kr/admg/program/admissions.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-21T22:17:55+00:00"
+    },
+    {
+      "uid": "fb960357f3af0cb7",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "나의 신청현황",
+      "link": "https://adm-g.unist.ac.kr/admg/program/application-status.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:55+00:00"
+    },
+    {
+      "uid": "6c48ed08de42b76c",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "대학원 행사",
+      "link": "https://adm-g.unist.ac.kr/admg/community/news.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:55+00:00"
+    },
+    {
+      "uid": "74167f9408f9755f",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "Contact us",
+      "link": "https://adm-g.unist.ac.kr/admg/community/contact-us.do",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:55+00:00"
+    },
+    {
+      "uid": "2a940ceeea6694ea",
+      "source_id": "unist_grad",
+      "org": "UNIST",
+      "org_type": "univ",
+      "title": "SEARCH",
+      "link": "https://adm-g.unist.ac.kr",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:55+00:00"
+    },
+    {
+      "uid": "e0a73d86abcb3358",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "м „нҳ•м•ҲлӮҙ",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub01/010101.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "8120f7a7657d9b86",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "мһҘн•ҷм•ҲлӮҙ",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub02/0201.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "7126c9c39df9506b",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "мһ…н•ҷмһҗлЈҢ",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub03/0305.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "5e920e6c599d18f7",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "Notice",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub04/0401.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "48016bd571b61a4e",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "мһ…н•ҷн”„лЎңк·ёлһЁ",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub06/0601.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "e56b9239891d21ac",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "лҙ„н•ҷкё° 2м°Ё",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub01/010201.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "37f630aba69f3e3b",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "нҠ№лі„м „нҳ•",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub01/0104.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "9139f825383f4ff7",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "к°Җмқ„н•ҷкё°",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub01/010301.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "f21ff9ec6ccefde5",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "лӘЁм§‘мҡ”к°• лӢӨмҡҙлЎңл“ң",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub01/010103.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "e42b7d49beb2bcdb",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "лӘЁм§‘мҡ”к°• лӢӨмҡҙлЎңл“ң",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub01/010203.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "2b14540c1294ccde",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "м „нҳ•мғҒм„ё",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub01/010401.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "937324a256450d0b",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "лӘЁм§‘мҡ”к°• лӢӨмҡҙлЎңл“ң",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub01/010303.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "528d952bed46c843",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "мқјл°ҳмһҘн•ҷ",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub02/0202.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "1559b373c3d1f0f6",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "н•ҷкіјм•ҲлӮҙ",
+      "link": "https://www.gist.ac.kr/kr/html/sub03/03010101.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "91e504745ac0bd06",
+      "source_id": "gist_grad",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "м—°кө¬мӢӨ мҶҢк°ңм§‘",
+      "link": "https://ewww.gist.ac.kr/gadm/html/sub03/0306.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "입학/입시"
+      ],
+      "collected_at": "2026-12-21T22:17:59+00:00"
+    },
+    {
+      "uid": "e10a66c65398cd9c",
+      "source_id": "gist_main",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "신입생Click!",
+      "link": "https://www.gist.ac.kr/kr/html/sub05/0509.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-21T22:18:02+00:00"
+    },
+    {
+      "uid": "d622ad992a1298bb",
+      "source_id": "gist_main",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "Portal",
+      "link": "https://portal.gist.ac.kr/login.jsp",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-21T22:18:02+00:00"
+    },
+    {
+      "uid": "954e8d4015c576b5",
+      "source_id": "gist_main",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "GIST 홀딩스",
+      "link": "https://gistholdings.com/",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-21T22:18:02+00:00"
+    },
+    {
+      "uid": "202d21c9cfe198a5",
+      "source_id": "gist_main",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "Facebook",
+      "link": "https://www.facebook.com/GIST.SNS",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-21T22:18:02+00:00"
+    },
+    {
+      "uid": "f7397b96413df419",
+      "source_id": "gist_main",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "Instagram",
+      "link": "https://www.instagram.com/gist.ac.kr/",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-21T22:18:02+00:00"
+    },
+    {
+      "uid": "18694536c54f7af0",
+      "source_id": "gist_main",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "Youtube",
+      "link": "https://www.youtube.com/c/GIST_YOUTUBE",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-21T22:18:02+00:00"
+    },
+    {
+      "uid": "da773cadb479bd73",
+      "source_id": "gist_main",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "LinkedIn",
+      "link": "https://www.linkedin.com/company/gwangju-institute-of-science-&-technology",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-21T22:18:02+00:00"
+    },
+    {
+      "uid": "53aaae95d1dd6182",
+      "source_id": "gist_main",
+      "org": "GIST",
+      "org_type": "univ",
+      "title": "About GIST",
+      "link": "https://www.gist.ac.kr/kr/html/sub01/0102.html",
+      "date": null,
+      "grade": [
+        "전체"
+      ],
+      "field": [
+        "융합/기타"
+      ],
+      "category": [
+        "연구/R&E",
+        "행사/설명회"
+      ],
+      "collected_at": "2026-12-21T22:18:02+00:00"
     }
   ]
 }
